@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Orchestrator",
+  "description": "An autonomous AI orchestrator dashboard that analyzes business inputs and delegates tasks across specialized AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
